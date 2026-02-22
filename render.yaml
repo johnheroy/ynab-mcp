@@ -1,0 +1,11 @@
+services:
+  - type: pserv
+    name: ynab-mcp
+    runtime: docker
+    region: ohio
+    plan: starter
+    envVars:
+      - key: YNAB_PAT
+        sync: false  # Prompts for value on first deploy; never stored in repo
+      - key: PORT
+        value: "10000"

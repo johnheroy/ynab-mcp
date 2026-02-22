@@ -1,0 +1,15 @@
+[project]
+name = "ynab-mcp-render"
+version = "0.1.0"
+description = "HTTP wrapper to deploy ynab-mcp-server on Render as a private service"
+requires-python = ">=3.11"
+dependencies = [
+    "ynab-mcp-server==0.2.1",
+    "mcp==1.9.4",
+    "uvicorn==0.32.1",
+    "starlette>=0.41.0,<1.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
